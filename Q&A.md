@@ -12,3 +12,4 @@
 ---
 * **Question:** _Can i give add permissions to races?_
 * **Answer:** _Yes, all of this is configurable in the races.yml file_
+---
